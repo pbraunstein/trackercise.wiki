@@ -1,0 +1,8 @@
+# Trackercise
+
+## Useful stuff
+
+### Refreshing database to match csv file
+* `python manage.py db downgrade base`
+* `python manage.py db upgrade`
+* `python manage.py run_importers`
