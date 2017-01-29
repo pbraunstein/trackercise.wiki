@@ -13,3 +13,6 @@
 ### Ticketing miscellany
 * Closed + later means it is something I want to do, but further down the road and don't want it in my direct queue
 * Closed + anything else means I'm not going to do it
+
+### Lines of code in the project
+* Run `find . -name '*html' -o -name '*py' | xargs wc -l`
