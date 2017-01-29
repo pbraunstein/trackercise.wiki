@@ -9,3 +9,7 @@
 * `python manage.py db downgrade base`
 * `python manage.py db upgrade`
 * `python manage.py run_importers`
+
+### Ticketing miscellany
+* Closed + later means it is something I want to do, but further down the road and don't want it in my direct queue
+* Closed + anything else means I'm not going to do it
