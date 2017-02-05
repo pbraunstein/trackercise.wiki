@@ -15,4 +15,4 @@
 * Closed + anything else means I'm not going to do it
 
 ### Lines of code in the project
-* Run `find . -name '*html' -o -name '*py' | xargs wc -l`
+* Run `find -X . -name '*html' -o -name '*py' | xargs wc -l`
