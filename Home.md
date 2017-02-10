@@ -16,3 +16,8 @@
 
 ### Lines of code in the project
 * Run `find -X . -name '*html' -o -name '*py' | xargs wc -l`
+
+### Testing (all from root of project)
+* All tests: `nosetests -v`
+* Unit tests: `nosetests -v --exclude-dir=app/service_tests`
+* Service tests: `nosetests -v app/service_tests`
