@@ -33,6 +33,7 @@
 1. `sudo yum install libffi-devel`
 1. `sudo yum install gcc`
 1. `sudo yum install postgresql95-server.x86_64`
+1. `pip install six` (This should be moved to requirements probably)
 1. `pip install -r requirements.txt`
 
 At this point getting errors about pg_ctl. Need to figure out what to do with that
