@@ -36,5 +36,8 @@
 1. `sudo yum install postgresql95-devel.x86_64`
 1. `pip install six` (This should be moved to requirements probably)
 1. `pip install -r requirements.txt`
-
-At this point getting errors about pg_ctl. Need to figure out what to do with that
+1. `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.1/install.sh | bash` // installs nvm
+1. `nvm install 6.9.5`
+1. Go to static directory
+1. `npm install`
+1. `npm run build`
