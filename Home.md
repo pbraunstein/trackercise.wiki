@@ -29,3 +29,9 @@
 1. Run `git clone https://github.com/pbraunstein/trackercise.git` to clone the repo
 1. `cd trackercize`
 1. `virtualenv venv`
+1. `source venv/bin/activate`
+1. `sudo yum install libffi-devel`
+1. `sudo yum install gcc`
+1. `pip install -r requirements.txt`
+
+At this point getting errors about pg_ctl. Need to figure out what to do with that
