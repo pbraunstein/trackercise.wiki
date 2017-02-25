@@ -31,6 +31,7 @@
 1. `virtualenv venv`
 1. `source venv/bin/activate`
 1. `sudo yum install libffi-devel`
+1. `sudo yum install nginx`
 1. `sudo yum install gcc`
 1. `sudo yum install postgresql95-server.x86_64`
 1. `sudo yum install postgresql95-devel.x86_64`
