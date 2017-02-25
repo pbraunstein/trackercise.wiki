@@ -43,7 +43,7 @@
 1. `npm install`
 1. `npm run build`
 1. Replace `nginx.conf` server section with:
-
+    ```
     server {
         location / {
             proxy_pass http://localhost:8000;
@@ -55,4 +55,7 @@
             alias /home/ec2-user/trackercise/app/static/dist;
         }
     }
-1. t
+    ```
+1. start nginx with `sudo /etc/init.d/nginx`
+1. start gunicorn with `gunicorn manage:app`
+1. Connection should work via HTTP!
