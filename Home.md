@@ -43,6 +43,7 @@
 1. `npm install`
 1. `npm run build`
 1. Replace `nginx.conf` server section with:
+
     server {
         location / {
             proxy_pass http://localhost:8000;
