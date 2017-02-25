@@ -27,3 +27,5 @@
 1. Run `sudo yum update`
 1. Run `sudo yum install git-all` to install git
 1. Run `git clone https://github.com/pbraunstein/trackercise.git` to clone the repo
+1. `cd trackercize`
+1. `virtualenv venv`
