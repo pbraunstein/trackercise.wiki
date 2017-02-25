@@ -25,3 +25,4 @@
 ### Deploying
 1. Launch an EC2 instance with the appropriate security settings
 1. Run `sudo yum update`
+1. Run `sudo yum install git-all` to install git
