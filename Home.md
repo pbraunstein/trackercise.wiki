@@ -42,3 +42,16 @@
 1. Go to static directory
 1. `npm install`
 1. `npm run build`
+1. Replace `nginx.conf` server section with:
+    server {
+        location / {
+            proxy_pass http://localhost:8000;
+            proxy_set_header Host $host;
+            proxy_set_header X-Real-IP $remote_addr;
+        }
+
+        location /static {
+            alias /home/ec2-user/trackercise/app/static/dist;
+        }
+    }
+1. t
