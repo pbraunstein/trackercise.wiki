@@ -28,34 +28,5 @@
 1. Run `sudo yum install git-all` to install git
 1. Run `git clone https://github.com/pbraunstein/trackercise.git` to clone the repo
 1. `cd trackercize`
-1. `virtualenv venv`
-1. `source venv/bin/activate`
-1. `sudo yum install libffi-devel`
-1. `sudo yum install nginx`
-1. `sudo yum install gcc`
-1. `sudo yum install postgresql95-server.x86_64`
-1. `sudo yum install postgresql95-devel.x86_64`
-1. `pip install six` (This should be moved to requirements probably)
-1. `pip install -r requirements.txt`
-1. `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.1/install.sh | bash` // installs nvm
-1. `nvm install 6.9.5`
-1. Go to static directory
-1. `npm install`
-1. `npm run build`
-1. Replace `nginx.conf` server section with:
-    ```
-    server {
-        location / {
-            proxy_pass http://localhost:8000;
-            proxy_set_header Host $host;
-            proxy_set_header X-Real-IP $remote_addr;
-        }
+1. `./aws_setup.bash` to complete setup
 
-        location /static {
-            alias /home/ec2-user/trackercise/app/static/dist;
-        }
-    }
-    ```
-1. start nginx with `sudo /etc/init.d/nginx`
-1. start gunicorn with `gunicorn manage:app`
-1. Connection should work via HTTP!
