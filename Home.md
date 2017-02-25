@@ -26,3 +26,4 @@
 1. Launch an EC2 instance with the appropriate security settings
 1. Run `sudo yum update`
 1. Run `sudo yum install git-all` to install git
+1. Run `git clone https://github.com/pbraunstein/trackercise.git` to clone the repo
