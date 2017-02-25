@@ -14,10 +14,13 @@
 * Closed + later means it is something I want to do, but further down the road and don't want it in my direct queue
 * Closed + anything else means I'm not going to do it
 
-### Lines of code in the project
+### Lines of code in the project (This is outdated since the advent of TypeScript)
 * Run `find -X . -name '*html' -o -name '*py' | xargs wc -l`
 
 ### Testing (all from root of project)
 * All tests: `nosetests -v`
 * Unit tests: `nosetests -v --exclude-dir=app/service_tests`
 * Service tests: `nosetests -v app/service_tests`
+
+### Deploying
+1. Launch an EC2 instance with the appropriate security settings
