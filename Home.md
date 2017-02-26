@@ -29,6 +29,12 @@
 1. Run `git clone https://github.com/pbraunstein/trackercise.git` to clone the repo
 1. `cd trackercize`
 1. `./aws_setup.bash` to install and build a bunch of things
+1. Create RDS instance (should *not* be publicly available)
+1. Create a database using the `createdb` psql tool ssh'd from EC2 instance
+1. In ec2 instance export the `DATABASE_URL` as `postgresql://USER:PASSWORD@DB_ENDPOINT/DB_NAME`
+1. `python manage.py db upgrade`
+1. `python manage.py run_importers`
+1. Start the server (see below)
 
 ### Starting the gunicorn and nginx server
 1. source the virtual environment
