@@ -28,5 +28,13 @@
 1. Run `sudo yum install git-all` to install git
 1. Run `git clone https://github.com/pbraunstein/trackercise.git` to clone the repo
 1. `cd trackercize`
-1. `./aws_setup.bash` to complete setup
+1. `./aws_setup.bash` to install and build a bunch of things
+
+### Starting the gunicorn and nginx server
+1. source the virtual environment
+1. `./start_prod_server.bash`
+
+### Stopping the gunicorn and nginx server
+1. `./stop_prod_server.bash`
+
 
