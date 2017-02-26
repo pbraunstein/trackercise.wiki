@@ -32,6 +32,7 @@
 1. Create RDS instance (should *not* be publicly available)
 1. Create a database using the `createdb` psql tool ssh'd from EC2 instance
 1. In ec2 instance export the `DATABASE_URL` as `postgresql://USER:PASSWORD@DB_ENDPOINT/DB_NAME`
+1. `source venv/bin/activate`
 1. `python manage.py db upgrade`
 1. `python manage.py run_importers`
 1. Start the server (see below)
