@@ -15,7 +15,7 @@
 * Closed + anything else means I'm not going to do it
 
 ### Lines of code in the project
-* Run `find . -type f -name "*ts" -not -path "./app/static/node_modules/*" -o -type f -name "*html" -not -path "./app/static/node_modules/*" -o -type f -name "*py" | xargs wc -l`
+* Run `find . -type f -name "*ts" -not -path "./app/static/node_modules/*" -o -type f -name "*html" -not -path "./app/static/node_modules/*" -o -type f -name "*py" | xargs wc -l` from root of project
 
 ### Compile front end and run
 * Run `npm run build --prefix app/static/ && say "done"  && gunicorn manage:app`
