@@ -14,8 +14,8 @@
 * Closed + later means it is something I want to do, but further down the road and don't want it in my direct queue
 * Closed + anything else means I'm not going to do it
 
-### Lines of code in the project (This is outdated since the advent of TypeScript)
-* Run `find -X . -name '*html' -o -name '*py' | xargs wc -l`
+### Lines of code in the project
+* Run `find . -type f -name "*ts" -not -path "./app/static/node_modules/*" -o -type f -name "*html" -not -path "./app/static/node_modules/*" -o -type f -name "*py" | xargs wc -l`
 
 ### Compile front end and run
 * Run `npm run build --prefix app/static/ && say "done"  && gunicorn manage:app`
