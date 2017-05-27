@@ -33,7 +33,7 @@
 1. `cd trackercize`
 1. `./aws_setup.bash` to install and build a bunch of things
 1. Create RDS instance (should *not* be publicly available)
-1. Create a database using the `createdb` psql tool ssh'd from EC2 instance
+1. Create a database using the `createdb` psql tool ssh'd from EC2 instance. e.g. `createdb -h [ENDPOINT w/o port number] -p 5432 -U [DATABASE USER NAME] [DB_NAME]` then enter database password
 1. In ec2 instance export the `DATABASE_URL` as `postgresql://USER:PASSWORD@DB_ENDPOINT/DB_NAME`
 1. `source venv/bin/activate`
 1. `python manage.py db upgrade`
