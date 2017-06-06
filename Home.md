@@ -47,4 +47,6 @@
 ### Stopping the gunicorn and nginx server
 1. `./stop_prod_server.bash`
 
-
+### Setting up weekly exports
+1. Install a cronjob: `47 11 * * 2 $HOME/trackercise/backup_s3.bash` Runs every Tuesday at 11:47 UTC time.
+1. To edit cronjobs run `crontab -e`
