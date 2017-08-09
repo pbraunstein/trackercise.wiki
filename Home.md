@@ -24,6 +24,7 @@
 * All tests: `nosetests -v`
 * Unit tests: `nosetests -v --exclude-dir=app/service_tests`
 * Service tests: `nosetests -v app/service_tests`
+* Python code style `flake8 .`
 
 ### Deploying
 1. Launch an EC2 instance with the appropriate security settings
